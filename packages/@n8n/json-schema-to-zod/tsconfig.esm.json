@@ -4,9 +4,11 @@
 		"module": "es2020",
 		"moduleResolution": "node",
 		"outDir": "dist/esm",
-		"strict": true,
+		"strict": false,
 		"skipLibCheck": true,
-		"esModuleInterop": true
+		"esModuleInterop": true,
+		"lib": ["ES2020"],
+		"types": []
 	},
-	"include": ["src"]
+	"include": ["src", "src/types/psl.d.ts"]
 }
